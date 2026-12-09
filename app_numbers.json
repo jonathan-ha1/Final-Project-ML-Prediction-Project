@@ -1,0 +1,16 @@
+{
+ "task": "regression",
+ "target": "rv_next",
+ "columns": [
+  "rv",
+  "vix"
+ ],
+ "defaults": {
+  "rv": 2.461474547902391,
+  "vix": 2.8547445802530134
+ },
+ "err_lo": -0.9668283280720664,
+ "err_hi": 0.8660090931163541,
+ "level": 0.9,
+ "measured_coverage": 0.9516908212560387
+}
