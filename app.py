@@ -43,7 +43,7 @@ else:
 grid = np.linspace(9.0, 80.0, 60)
 Xg = pd.DataFrame([{**row, "vix": np.log(v)} for v in grid])[nums["columns"]]
 pg = model.predict(Xg)
-fig, ax = plt.subplots(figsize=(10, 3.2))
+fig, ax = plt.subplots(figsize=(10, 2.6))
 ax.fill_between(grid, np.exp(pg + nums["err_lo"]), np.exp(pg + nums["err_hi"]), alpha=0.2)
 ax.plot(grid, np.exp(pg))
 ax.axvline(vix, ls="--", color="red")
